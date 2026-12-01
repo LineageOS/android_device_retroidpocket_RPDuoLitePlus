@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a38efb7e_b9cb636e",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-01T15:23:02Z",
+      "side": 1,
+      "message": "todo: uncomment when we have correct driver.",
+      "revId": "18e0b836c867689934ba31a824adabede3680444",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
