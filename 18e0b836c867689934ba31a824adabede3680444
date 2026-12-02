@@ -16,6 +16,24 @@
       "message": "todo: uncomment when we have correct driver.",
       "revId": "18e0b836c867689934ba31a824adabede3680444",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c9dcb9e_8fce86ee",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 3
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-02T21:18:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a38efb7e_b9cb636e",
+      "revId": "18e0b836c867689934ba31a824adabede3680444",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
