@@ -74,3 +74,6 @@ vendor/firmware/mcuapp_firmware.bin
 
 # Touchscreen firmware
 vendor/firmware/Himax_firmware.bin
+
+# WiFi firmware
+persist/bdwlan.elf:vendor/firmware/wlan/qca_cld/wcn7750/bdwlan.elf
